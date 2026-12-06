@@ -218,7 +218,3 @@ As principais ferramentas utilizadas por este membro são:
 Todos os integrantes utilizaram LLMs para dinamizar o processo de construção de códigos. Declaramos que o uso de IA não comprometeu nosso aprendizado ou entendimento de funcionamento do projeto e que esse recurso somente foi buscado como uma forma de adequar as tarefas conforme a demanda de entregas e tempo disponível.
 
 Os modelos utilizados foram: **DeepSeek**, **Claude** e **Gemini**.
-
----
-
-## 9. [GitHub](https://github.com/oandredev/projeto-gerenciamento-de-saude)
